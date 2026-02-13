@@ -1,0 +1,351 @@
+{
+  "info": {
+    "_postman_id": "502306be-9dbc-4211-a692-63f17412e2a5",
+    "name": "🏋️ Guía de Consultas HTTP - Gestión Gimnasio - Villastrigo_Sanz_Alejandro_DWES04_TE01",
+    "description": "Colección de consultas para la gestión de clases y reservas del gimnasio.\n\n🔍 **Instrucciones:** \n1. La URL base es `http://localhost/dwes04-te-2526-avillastrigo/public/index.php`.\n2.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "44924029"
+  },
+  "item": [
+    {
+      "name": "Clases",
+      "item": [
+        {
+          "name": "1. Obtener todas las Clases",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost/dwes04-te-2526-avillastrigo/public/index.php?resource=clases",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "dwes04-te-2526-avillastrigo",
+                "public",
+                "index.php"
+              ],
+              "query": [
+                {
+                  "key": "resource",
+                  "value": "clases"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "2. Obtener Clase por ID",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost/dwes04-te-2526-avillastrigo/public/index.php?resource=clases&id={{id_clase}}",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "dwes04-te-2526-avillastrigo",
+                "public",
+                "index.php"
+              ],
+              "query": [
+                {
+                  "key": "resource",
+                  "value": "clases"
+                },
+                {
+                  "key": "id",
+                  "value": "{{id_clase}}"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "3. Crear nueva Clase",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"nombre_actividad\": \"Yoga Flow\",\n    \"instructor\": \"Elena Martinez\",\n    \"horario\": \"09:30:00\",\n    \"capacidad_max\": 15,\n    \"nivel\": \"Iniciacion\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost/dwes04-te-2526-avillastrigo/public/index.php?resource=clases",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "dwes04-te-2526-avillastrigo",
+                "public",
+                "index.php"
+              ],
+              "query": [
+                {
+                  "key": "resource",
+                  "value": "clases"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "4. Actualizar Clase",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"nombre_actividad\": \"Yoga Avanzado\",\n    \"instructor\": \"Elena Martinez\",\n    \"horario\": \"10:30:00\",\n    \"capacidad_max\": 10,\n    \"nivel\": \"Avanzado\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost/dwes04-te-2526-avillastrigo/public/index.php?resource=clases&id={{id_clase}}",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "dwes04-te-2526-avillastrigo",
+                "public",
+                "index.php"
+              ],
+              "query": [
+                {
+                  "key": "resource",
+                  "value": "clases"
+                },
+                {
+                  "key": "id",
+                  "value": "{{id_clase}}"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "5. Eliminar Clase",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "http://localhost/dwes04-te-2526-avillastrigo/public/index.php?resource=clases&id={{id_clase}}",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "dwes04-te-2526-avillastrigo",
+                "public",
+                "index.php"
+              ],
+              "query": [
+                {
+                  "key": "resource",
+                  "value": "clases"
+                },
+                {
+                  "key": "id",
+                  "value": "{{id_clase}}"
+                }
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Reservas",
+      "item": [
+        {
+          "name": "1. Obtener todas las Reservas",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost/dwes04-te-2526-avillastrigo/public/index.php?resource=reservas",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "dwes04-te-2526-avillastrigo",
+                "public",
+                "index.php"
+              ],
+              "query": [
+                {
+                  "key": "resource",
+                  "value": "reservas"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "2. Obtener Reserva por ID",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost/dwes04-te-2526-avillastrigo/public/index.php?resource=reservas&id={{id_reserva}}",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "dwes04-te-2526-avillastrigo",
+                "public",
+                "index.php"
+              ],
+              "query": [
+                {
+                  "key": "resource",
+                  "value": "reservas"
+                },
+                {
+                  "key": "id",
+                  "value": "{{id_reserva}}"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "3. Crear nueva Reserva",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"cliente_nombre\": \"Mikel Vesga\",\n    \"cliente_email\": \"vesga@mail.com\",\n    \"clase_id\": 1\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost/dwes04-te-2526-avillastrigo/public/index.php?resource=reservas",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "dwes04-te-2526-avillastrigo",
+                "public",
+                "index.php"
+              ],
+              "query": [
+                {
+                  "key": "resource",
+                  "value": "reservas"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "4. Actualizar Reserva",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"cliente_nombre\": \"Mikel Actualizado\",\n    \"cliente_email\": \"nuevo_email@mail.com\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost/dwes04-te-2526-avillastrigo/public/index.php?resource=reservas&id={{id_reserva}}",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "dwes04-te-2526-avillastrigo",
+                "public",
+                "index.php"
+              ],
+              "query": [
+                {
+                  "key": "resource",
+                  "value": "reservas"
+                },
+                {
+                  "key": "id",
+                  "value": "{{id_reserva}}"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "5. Eliminar Reserva",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "http://localhost/dwes04-te-2526-avillastrigo/public/index.php?resource=reservas&id={{id_reserva}}",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "dwes04-te-2526-avillastrigo",
+                "public",
+                "index.php"
+              ],
+              "query": [
+                {
+                  "key": "resource",
+                  "value": "reservas"
+                },
+                {
+                  "key": "id",
+                  "value": "{{id_reserva}}"
+                }
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    }
+  ],
+  "variable": [
+    {
+      "key": "id_clase",
+      "value": "1"
+    },
+    {
+      "key": "id_reserva",
+      "value": "1"
+    }
+  ]
+}
